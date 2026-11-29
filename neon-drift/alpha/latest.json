@@ -1,0 +1,4 @@
+{
+  "payload": "{\"game\":\"neon-drift\",\"channel\":\"alpha\",\"runtime\":1,\"revision\":2,\"version\":\"0.1.2\",\"artifact\":{\"url\":\"https://raw.githubusercontent.com/orchestrate-devbox/game-update-feed/main/neon-drift/alpha/0.1.2.zip\",\"sha256\":\"cf55383bf8592b4e7d8c94fd134b4cc1ad6c8a1563481fc459981ec6afcd53b1\",\"bytes\":91803}}",
+  "signature": "WuKV6x15tv5AtRrstqneSny6kSQzZwCrlamiqhhpOqoDRZIfliV/o8CS4pdoMVWKY1H6FHnGxzwDVPj6VyJhic12DDJYP5wpNu9JHDVVykK2xUQLa8VuQ/4/AdbqVRPuQs2+/y0ved4qkbbpUGIyngYsItjROfSUSnnnTN6AAJDpPfR+8mrJSYel5cgLSlH+EoaLxYkH3t63wyUSYItVQ9eG76Flbb7d/qoxgrpTFdFAx+GaJH5SNlDWbPTwRi5kqC+PyB/eju47ubZNWPibhpPnXwAopu8g+S84lnE9JHZT4Tw3KaVbhtcV+j7bgWoPHc6/Lu/qwNhEQlr5An7VlQ=="
+}
